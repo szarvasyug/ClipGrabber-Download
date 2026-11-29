@@ -1,0 +1,45 @@
+name: 🐞 Fehler melden
+description: Etwas funktioniert nicht wie erwartet? Danke, dass du hilfst, ClipGrabber besser zu machen!
+title: "[Fehler] "
+labels: ["Fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du dir die Zeit nimmst! 🙌 Je genauer die Beschreibung, desto schneller ist der Fehler behoben.
+        **Tipp:** In der Menüleiste gibt es „Diagnose-Report kopieren“ – einfach unten einfügen.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht, was hast du erwartet, und was ist stattdessen passiert?
+      placeholder: "Ich habe einen Link kopiert, der Download blieb bei 40 % stehen …"
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: So lässt es sich nachstellen
+      placeholder: |
+        1. …
+        2. …
+        3. …
+  - type: input
+    id: link
+    attributes:
+      label: Betroffener Link (falls es um einen Download geht)
+      placeholder: "https://…"
+  - type: input
+    id: version
+    attributes:
+      label: ClipGrabber-Version und macOS-Version
+      description: Steht in den Einstellungen unter „Über ClipGrabber“.
+      placeholder: "ClipGrabber 0.7.0, macOS 15.2, Apple-Chip"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnose
+    attributes:
+      label: Diagnose-Report (optional, sehr hilfreich)
+      description: Menüleiste › „Diagnose-Report kopieren“ und hier einfügen.
+      render: text

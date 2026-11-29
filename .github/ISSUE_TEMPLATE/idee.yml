@@ -1,0 +1,26 @@
+name: 💡 Idee vorschlagen
+description: Du hast eine Idee, wie ClipGrabber noch besser wird? Her damit!
+title: "[Idee] "
+labels: ["Idee"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Super, dass du mitdenkst! 🚀 Viele Funktionen in ClipGrabber sind aus genau solchen Vorschlägen entstanden.
+  - type: textarea
+    id: idee
+    attributes:
+      label: Deine Idee
+      description: Was soll ClipGrabber können oder anders machen?
+    validations:
+      required: true
+  - type: textarea
+    id: wozu
+    attributes:
+      label: Wobei würde dir das helfen?
+      description: Beschreib kurz die Situation – so finden wir die beste Lösung.
+  - type: input
+    id: seite
+    attributes:
+      label: Betroffene Seite oder Funktion (optional)
+      placeholder: "z. B. eine Mediathek, das Radio, die Bibliothek …"

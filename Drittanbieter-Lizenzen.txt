@@ -1,0 +1,51 @@
+ClipGrabber — Drittanbieter-Lizenzen
+====================================
+
+ClipGrabber (© 2026 Szarvasy UG) enthält die folgenden Programme und Bibliotheken anderer
+Projekte. Sie werden unverändert mitgeliefert und als eigene Programme aufgerufen; ihre
+Lizenzen gelten für sie unabhängig von ClipGrabber.
+
+
+ffmpeg und ffprobe — GNU General Public License, Version 3 (GPLv3)
+------------------------------------------------------------------
+Statische Builds von https://ffmpeg.martin-riedl.de (mit GPL-Komponenten, u. a. x264, x265).
+Projekt und Lizenz: https://ffmpeg.org · https://www.gnu.org/licenses/gpl-3.0.html
+Quellcode: Jede ClipGrabber-Version enthält unter ihren Release-Dateien den Quellcode der
+mitgelieferten ffmpeg-Version (ffmpeg-<Version>.tar.xz). Er liegt dort, solange die
+Version selbst angeboten wird.
+Die Builds binden weitere freie Bibliotheken statisch ein (u. a. x264, x265, libvpx, dav1d,
+SVT-AV1, rav1e, aom, opus, lame, vorbis, libass, freetype, harfbuzz, OpenSSL, srt, zimg,
+vmaf). Build-Anleitung samt genauer Versionen und Quell-Adressen aller Bibliotheken:
+https://git.martin-riedl.de/ffmpeg/build-script
+Übersicht der enthaltenen Bibliotheken mit Links zu ihren Quellen: https://ffmpeg.martin-riedl.de
+
+
+yt-dlp — The Unlicense (gemeinfrei)
+-----------------------------------
+https://github.com/yt-dlp/yt-dlp
+Die mitgelieferte Programmdatei enthält Python und weitere Bibliotheken unter ihren eigenen
+freien Lizenzen (Liste: https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt).
+
+
+7-Zip (7zz) — GNU LGPL 2.1 mit unRAR-Einschränkung, teils BSD
+-------------------------------------------------------------
+Copyright (C) Igor Pavlov · https://www.7-zip.org · https://github.com/ip7z/7zip
+Der unRAR-Code darf nicht dazu verwendet werden, den RAR-Kompressionsalgorithmus
+nachzubauen. Vollständiger Lizenztext: https://www.7-zip.org/license.txt
+
+
+Chromaprint / fpcalc — MIT; enthält Teile von FFmpeg (LGPL 2.1)
+---------------------------------------------------------------
+https://acoustid.org/chromaprint · https://github.com/acoustid/chromaprint
+
+
+SwiftSoup — MIT
+---------------
+Copyright (c) 2016 Nabil Chatbi · https://github.com/scinfu/SwiftSoup
+
+
+Schriften — SIL Open Font License 1.1
+-------------------------------------
+Orbitron (Matt McInerney) · https://github.com/theleagueof/orbitron
+Press Start 2P (CodeMan38) · https://fonts.google.com/specimen/Press+Start+2P
+Lizenztext: https://openfontlicense.org

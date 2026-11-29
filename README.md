@@ -8,6 +8,8 @@
   <a href="https://buymeacoffee.com/ph72r77d4cw"><b>☕ Einen Kaffee spendieren</b></a>
 </p>
 
+<p align="center"><b>🇩🇪 Deutsch</b> · <a href="#-english"><b>🇬🇧 English</b></a></p>
+
 # ClipGrabber
 
 **Link kopieren – fertig.** ClipGrabber sitzt oben in deiner Menüleiste, erkennt kopierte Links
@@ -48,7 +50,7 @@ Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 1. Unter [**Releases**](../../releases/latest) die Datei **`ClipGrabber_<Version>.dmg`** laden.
 2. Die DMG öffnen (Doppelklick) und **ClipGrabber** doppelklicken.
 3. ClipGrabber fragt, ob es sich in den Programme-Ordner bewegen darf – mit **Ja** bestätigen.
-4. Fertig! Oben rechts in der Menüleiste erscheint das ClipGrabber-Symbol.
+4. Sprache wählen (Deutsch oder English) – fertig! Oben rechts in der Menüleiste erscheint das ClipGrabber-Symbol.
    Jetzt einfach einen Link kopieren (⌘C) – der Download startet von selbst.
 
 Die App ist **von Apple beglaubigt**, es erscheint keine Warnung. Alles Nötige ist schon an Bord
@@ -113,4 +115,79 @@ Den Quellcode der mitgelieferten ffmpeg-Version findest du bei jeder Version unt
 
 ---
 
-Herausgeber: Szarvasy UG
+## 🇬🇧 English
+
+**Copy a link – done.** ClipGrabber sits in your menu bar, recognizes copied links and downloads the
+video, music or images behind them. No ads, no subscription, no account. Plus a music player,
+internet radio and much more. **The app is available in English and German** – you choose the
+language on first launch and can change it anytime in Settings › General.
+
+### What ClipGrabber can do
+
+- 🎬 **Download videos** from YouTube, Vimeo, public broadcaster media libraries, social networks
+  and many more sites – in the quality you choose, with subtitles and chapters if you like
+- 🎵 **Download music** as audio files, with title, artist and cover
+- 🖼️ **Download images** from image hosts and entire gallery pages
+- ⏯️ **Control downloads:** pause, resume, rename, cancel – the queue even survives a restart
+- 🎧 **Music player** with library, search, queue and matching music video – with star ratings,
+  BPM, favorite songs and your own playlists
+- 🔊 **Even loudness:** every track plays at the same volume – also when switching between radio and your own music
+- 📻 **Internet radio** with thousands of stations, favorites and track display
+- 🎤 **Karaoke and transcription:** generate lyrics and subtitles automatically (optional)
+- 🎞️ **Video Studio** to watch and organize your videos
+- 📰 **News** from freely available sources in Germany, Europe and the US
+
+### Installation – done in a minute
+
+1. Under [**Releases**](../../releases/latest), download **`ClipGrabber_<version>.dmg`**.
+2. Open the DMG (double-click) and double-click **ClipGrabber**.
+3. ClipGrabber asks whether it may move itself to the Applications folder – confirm with **Yes**.
+4. Pick your language – done! The ClipGrabber icon appears in the menu bar at the top right.
+   Now just copy a link (⌘C) – the download starts by itself.
+
+The app is **notarized by Apple**, so no warning appears. Everything it needs is on board
+(yt-dlp, ffmpeg, 7-Zip, fpcalc) – no Homebrew or Terminal required.
+
+**Requirements:** macOS 14 (Sonoma) or later, Mac with Apple silicon **or** Intel processor.
+
+> ClipGrabber is a menu bar app: there is no Dock icon. Open the main window via the icon at the top right.
+
+### Updates arrive on their own
+
+ClipGrabber checks for a new version every few hours. When one is available, the app shows you the
+version number and what’s new – one click on **“Update Now”** is all it takes. If you do nothing,
+the update installs automatically while nothing is downloading or playing. Afterwards ClipGrabber
+shows what’s new; all changes of every version are under **Settings › Updates › What’s New** and
+here under [Releases](../../releases).
+
+### 🤝 Join in – together we make ClipGrabber better!
+
+ClipGrabber is developed in spare time and thrives on your feedback. Every idea and every bug
+report helps – you don’t need to be a programmer, and English is very welcome:
+
+- 🐞 **Something not working?** → [Report a bug](../../issues/new?template=fehler.yml)
+  (Tip: “Copy Diagnostic Report” in the menu bar – just paste it into the form.)
+- 💡 **Got an idea?** → [Suggest an idea](../../issues/new?template=idee.yml)
+- 👍 **Like an idea?** → Give it a thumbs-up under [Issues](../../issues).
+- ⭐ **Enjoying ClipGrabber?** → Star the project at the top right and tell your friends.
+
+### ☕ A small tip is fair
+
+ClipGrabber is free and stays free – no ads, no data collection. Behind it are countless hours of
+development, testing and maintenance, so downloads keep working when websites change again.
+
+**If ClipGrabber saves you time or brings you joy, a small tip would be fair.**
+Even the price of a coffee keeps development going – and every bit of support is hugely motivating. Thank you! 💛
+
+<p align="center">
+  <a href="https://buymeacoffee.com/ph72r77d4cw"><b>☕ Buy me a coffee</b></a>
+</p>
+
+### Licenses
+
+ClipGrabber includes free software from other projects, see [Drittanbieter-Lizenzen.txt](Drittanbieter-Lizenzen.txt)
+(third-party licenses). The source code of the bundled ffmpeg version is attached to every release.
+
+---
+
+Herausgeber · Publisher: Szarvasy UG

@@ -1,5 +1,5 @@
-name: 🐞 Fehler melden
-description: Etwas funktioniert nicht wie erwartet? Danke, dass du hilfst, ClipGrabber besser zu machen!
+name: 🐞 Fehler melden · Report a bug
+description: Etwas funktioniert nicht? · Something isn’t working? Danke! · Thanks for helping!
 title: "[Fehler] "
 labels: ["Fehler"]
 body:
@@ -8,10 +8,12 @@ body:
       value: |
         Danke, dass du dir die Zeit nimmst! 🙌 Je genauer die Beschreibung, desto schneller ist der Fehler behoben.
         **Tipp:** In der Menüleiste gibt es „Diagnose-Report kopieren“ – einfach unten einfügen.
+
+        Thanks for taking the time! 🙌 English is welcome. **Tip:** use “Copy Diagnostic Report” in the menu bar and paste it below.
   - type: textarea
     id: was
     attributes:
-      label: Was ist passiert?
+      label: Was ist passiert? · What happened?
       description: Was hast du gemacht, was hast du erwartet, und was ist stattdessen passiert?
       placeholder: "Ich habe einen Link kopiert, der Download blieb bei 40 % stehen …"
     validations:
@@ -19,7 +21,7 @@ body:
   - type: textarea
     id: schritte
     attributes:
-      label: So lässt es sich nachstellen
+      label: So lässt es sich nachstellen · Steps to reproduce
       placeholder: |
         1. …
         2. …
@@ -27,12 +29,12 @@ body:
   - type: input
     id: link
     attributes:
-      label: Betroffener Link (falls es um einen Download geht)
+      label: Betroffener Link · Affected link (for downloads)
       placeholder: "https://…"
   - type: input
     id: version
     attributes:
-      label: ClipGrabber-Version und macOS-Version
+      label: ClipGrabber- und macOS-Version · ClipGrabber and macOS version
       description: Steht in den Einstellungen unter „Über ClipGrabber“.
       placeholder: "ClipGrabber 0.7.0, macOS 15.2, Apple-Chip"
     validations:
@@ -40,6 +42,6 @@ body:
   - type: textarea
     id: diagnose
     attributes:
-      label: Diagnose-Report (optional, sehr hilfreich)
+      label: Diagnose-Report · Diagnostic report (optional, very helpful)
       description: Menüleiste › „Diagnose-Report kopieren“ und hier einfügen.
       render: text

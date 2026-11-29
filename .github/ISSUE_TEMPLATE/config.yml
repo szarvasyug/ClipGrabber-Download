@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: ⬇️ ClipGrabber herunterladen
+  - name: ⬇️ ClipGrabber herunterladen · Download
     url: https://github.com/szarvasyug/ClipGrabber-Download/releases/latest
-    about: Die neueste Version als DMG – einfach öffnen und loslegen.
-  - name: ☕ Einen Kaffee spendieren
+    about: Die neueste Version als DMG · The latest version as a DMG.
+  - name: ☕ Einen Kaffee spendieren · Buy me a coffee
     url: https://buymeacoffee.com/ph72r77d4cw
-    about: ClipGrabber ist kostenlos – ein kleiner Obolus hält die Weiterentwicklung am Laufen. Danke!
+    about: ClipGrabber ist kostenlos – ein kleiner Obolus hält die Entwicklung am Laufen. · ClipGrabber is free – a small tip keeps it going. Thanks!

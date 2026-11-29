@@ -14,6 +14,19 @@
 und lädt das Video, die Musik oder die Bilder dahinter. Ohne Werbung, ohne Abo, ohne Anmeldung.
 Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 
+## So sieht ClipGrabber aus
+
+<p align="center">
+  <img src="bilder/ClipGrabber-1-Suchen.png" alt="Ein Suchfeld für deine Musik und Neues zum Herunterladen" width="800">
+</p>
+<p align="center"><i>Ein Suchfeld für alles: deine Musik, Neues zum Herunterladen – mit Musikvideo und Karaoke-Text.</i></p>
+
+<p align="center">
+  <img src="bilder/ClipGrabber-2-Bibliothek.png" alt="Musik-Bibliothek mit Bewertung und BPM" width="400">
+  <img src="bilder/ClipGrabber-3-Radio.png" alt="Internetradio mit Künstler-Infos" width="400">
+</p>
+<p align="center"><i>Links: deine Bibliothek mit Sternen, BPM und Wiedergabelisten · Rechts: Internetradio mit Künstler-Infos</i></p>
+
 ## Was ClipGrabber kann
 
 - 🎬 **Videos laden** von YouTube, Vimeo, den Mediatheken (arte, ZDF, ARD …), sozialen Netzwerken
@@ -22,7 +35,9 @@ Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 - 🖼️ **Bilder laden** von Bildhostern und ganzen Galerie-Seiten
 - ⏯️ **Downloads steuern:** pausieren, fortsetzen, umbenennen, abbrechen – die Warteschlange
   übersteht auch einen Neustart
-- 🎧 **Musik-Player** mit Bibliothek, Suche, Warteschlange und passendem Musikvideo
+- 🎧 **Musik-Player** mit Bibliothek, Suche, Warteschlange und passendem Musikvideo –
+  mit Sterne-Bewertung, BPM, Lieblingsliedern und eigenen Wiedergabelisten
+- 🔊 **Alles gleich laut:** jeder Titel klingt gleich laut – auch beim Wechsel zwischen Radio und eigener Musik
 - 📻 **Internetradio** mit tausenden Sendern, Favoriten und Titelanzeige
 - 🎤 **Karaoke und Transkription:** Liedtexte und Untertitel automatisch erzeugen (optional)
 - 🎞️ **Video-Studio** zum Ansehen und Ordnen deiner Videos
@@ -46,9 +61,11 @@ Die App ist **von Apple beglaubigt**, es erscheint keine Warnung. Alles Nötige 
 
 ## Updates kommen von allein
 
-ClipGrabber schaut alle paar Stunden nach einer neuen Version, prüft sie auf Echtheit und spielt
-sie ein, sobald gerade nichts lädt oder spielt. Danach zeigt die App, was neu ist.
-Einstellungen › Updates zeigt den Stand und erlaubt eine Prüfung von Hand.
+ClipGrabber schaut alle paar Stunden nach einer neuen Version. Ist eine da, zeigt die App sie dir
+mit Versionsnummer und den Neuerungen an – ein Klick auf **„Jetzt aktualisieren“** genügt.
+Wer nichts tut, bekommt das Update automatisch, sobald gerade nichts lädt oder spielt.
+Danach zeigt ClipGrabber, was neu ist. Alle Neuerungen jeder Version findest du unter
+**Einstellungen › Updates › Neuigkeiten** und hier unter [Releases](../../releases).
 
 ## 🤝 Mach mit – gemeinsam wird ClipGrabber besser!
 

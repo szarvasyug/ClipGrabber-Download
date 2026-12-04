@@ -29,6 +29,11 @@ Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 </p>
 <p align="center"><i>Links: deine Bibliothek mit Sternen, BPM und Wiedergabelisten · Rechts: Internetradio mit Künstler-Infos</i></p>
 
+<p align="center">
+  <img src="bilder/ClipGrabber-4-DJ-Pult.png" alt="DJ-Pult mit zwei Decks, Mischpult und Blenden" width="800">
+</p>
+<p align="center"><i>DJ-Pult: zwei Decks im Takt, Blenden zum Anklicken oder auf die Wellenform ziehen – oder der Auto-DJ mischt selbst, z. B. nur 80er.</i></p>
+
 ## Was ClipGrabber kann
 
 - 🎬 **Videos laden** von YouTube, Vimeo, den Mediatheken (arte, ZDF, ARD …), sozialen Netzwerken
@@ -41,6 +46,8 @@ Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
   mit Sterne-Bewertung, BPM, Lieblingsliedern und eigenen Wiedergabelisten
 - 🔊 **Alles gleich laut:** jeder Titel klingt gleich laut – auch beim Wechsel zwischen Radio und eigener Musik
 - 📻 **Internetradio** mit tausenden Sendern, Favoriten und Titelanzeige
+- 🎛️ **DJ-Pult** mit zwei Decks, Sync, Mischpult und Blenden (Echo, Filter, Aufbau …) – der Auto-DJ wählt
+  passende Titel und Übergänge selbst, auf Wunsch nur bestimmte Jahrzehnte, Genres oder Interpreten
 - 🎤 **Karaoke und Transkription:** Liedtexte und Untertitel automatisch erzeugen (optional)
 - 🎞️ **Video-Studio** zum Ansehen und Ordnen deiner Videos
 - 📰 **Nachrichten** aus frei verfügbaren Quellen in Deutschland, Europa und den USA
@@ -133,6 +140,8 @@ language on first launch and can change it anytime in Settings › General.
   BPM, favorite songs and your own playlists
 - 🔊 **Even loudness:** every track plays at the same volume – also when switching between radio and your own music
 - 📻 **Internet radio** with thousands of stations, favorites and track display
+- 🎛️ **DJ desk** with two decks, sync, mixer and transitions (echo, filter, riser …) – the Auto-DJ picks
+  matching songs and transitions by itself, optionally only certain decades, genres or artists
 - 🎤 **Karaoke and transcription:** generate lyrics and subtitles automatically (optional)
 - 🎞️ **Video Studio** to watch and organize your videos
 - 📰 **News** from freely available sources in Germany, Europe and the US

@@ -16,7 +16,15 @@
 und lädt das Video, die Musik oder die Bilder dahinter. Ohne Werbung, ohne Abo, ohne Anmeldung.
 Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 
-## Neu in Version 0.12.0
+## Neu in Version 0.12.1
+
+- 📋 **„Als Nächstes“ als ganze Liste:** sehen, was kommt – Titel hinzufügen, verschieben, entfernen und mit ⌘Z zurückholen
+- 🤖 **Die DJ-KI lernt dazu:** Daumen hoch oder runter nach einem Übergang, und sie richtet sich nach deinem Geschmack
+- 🎛️ **DJ-Pult klarer:** Der laufende Titel steht groß oben, „Mix starten“ genügt, und „?“ erklärt die Knöpfe
+- ⏯️ **Pause und Beenden** gut sichtbar bei Radio, eigener Musik und im DJ-Pult
+- 🎤 **Songtext beim Radio:** läuft mit, wenn das Lied erkannt wird – im Vollbild groß in der Mitte
+
+### Neu in Version 0.12.0
 
 - 📻 **Radio zurückspulen:** bis zu 30 Minuten zurück – und ein Lied nachträglich sichern.
   Titel, Cover und Video wechseln passend zum Lied
@@ -30,10 +38,6 @@ Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 Alles Weitere steht bei den [Releases](../../releases/latest).
 
 ## So sieht ClipGrabber aus
-
-*Die Bilder zeigen den neuesten Stand. Einzelne Knöpfe – etwa „Titel hinzufügen“, „Beenden“ oder der Songtext beim
-Radio – kommen erst mit dem nächsten Update nach 0.12.0.*
-*The screenshots show the latest build; a few buttons arrive with the next update after 0.12.0.*
 
 <p align="center">
   <img src="bilder/ClipGrabber-2-Bibliothek.png" alt="Meine Musik mit laufendem Lied und der Liste Als Nächstes" width="800">
@@ -149,7 +153,15 @@ video, music or images behind them. No ads, no subscription, no account. Plus a 
 internet radio and much more. **The app is available in English and German** – you choose the
 language on first launch and can change it anytime in Settings › General.
 
-### New in version 0.12.0
+### New in version 0.12.1
+
+- 📋 **“Up Next” as a full list:** see what's coming – add, move and remove tracks, and undo with ⌘Z
+- 🤖 **The DJ AI learns:** give a transition a thumbs up or down and it adapts to your taste
+- 🎛️ **Clearer DJ desk:** the current track is shown large at the top, “Start Mix” is all it takes, and “?” explains the buttons
+- ⏯️ **Pause and Stop** easy to find for radio, your own music and the DJ desk
+- 🎤 **Lyrics for radio:** they follow along when the song is recognized – large and centered in full screen
+
+#### New in version 0.12.0
 
 - 📻 **Rewind the radio:** up to 30 minutes back – and save a song after the fact.
   Title, cover and video change along with the song

@@ -16,23 +16,40 @@
 und lädt das Video, die Musik oder die Bilder dahinter. Ohne Werbung, ohne Abo, ohne Anmeldung.
 Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 
+## Neu in Version 0.12.0
+
+- 📻 **Radio zurückspulen:** bis zu 30 Minuten zurück – und ein Lied nachträglich sichern.
+  Titel, Cover und Video wechseln passend zum Lied
+- 🤖 **DJ-KI:** findet gute Stellen für Übergänge und mischt jedes Mal anders.
+  „Überrasch mich“ stellt dir einen Mix zusammen
+- 🎶 **Lied im Lied:** ein zweiter Titel wird passend in den laufenden eingeblendet
+- ⚡ **Sofort da:** Abspielen, Pause und Springen wirken ohne Verzögerung, auch mit AirPlay-Boxen
+- 🔊 **Mehrere Boxen:** mit der laufenden Musik aufeinander abstimmen
+- 🧰 **Neue Werkzeuge:** doppelte Titel finden, Lücken in Alben zeigen, Musik auf den USB-Stick bringen
+
+Alles Weitere steht bei den [Releases](../../releases/latest).
+
 ## So sieht ClipGrabber aus
 
-<p align="center">
-  <img src="bilder/ClipGrabber-1-Suchen.png" alt="Ein Suchfeld für deine Musik und Neues zum Herunterladen" width="800">
-</p>
-<p align="center"><i>Ein Suchfeld für alles: deine Musik, Neues zum Herunterladen – mit Musikvideo und Karaoke-Text.</i></p>
+*Die Bilder zeigen den neuesten Stand. Einzelne Knöpfe – etwa „Titel hinzufügen“, „Beenden“ oder der Songtext beim
+Radio – kommen erst mit dem nächsten Update nach 0.12.0.*
+*The screenshots show the latest build; a few buttons arrive with the next update after 0.12.0.*
 
 <p align="center">
-  <img src="bilder/ClipGrabber-2-Bibliothek.png" alt="Musik-Bibliothek mit Bewertung und BPM" width="400">
-  <img src="bilder/ClipGrabber-3-Radio.png" alt="Internetradio mit Künstler-Infos" width="400">
+  <img src="bilder/ClipGrabber-2-Bibliothek.png" alt="Meine Musik mit laufendem Lied und der Liste Als Nächstes" width="800">
 </p>
-<p align="center"><i>Links: deine Bibliothek mit Sternen, BPM und Wiedergabelisten · Rechts: Internetradio mit Künstler-Infos</i></p>
+<p align="center"><i>Meine Musik: das laufende Lied groß, darunter „Als Nächstes“ – Titel ziehen, hinzufügen oder entfernen.</i></p>
+
+<p align="center">
+  <img src="bilder/ClipGrabber-3-Radio.png" alt="Internetradio mit laufendem Lied, Klang-Grafik und Infos zum Künstler" width="400">
+  <img src="bilder/ClipGrabber-1-Suchen.png" alt="Suche in der eigenen Musik mit Alben und Titeln" width="400">
+</p>
+<p align="center"><i>Links: Internetradio mit Titel, Klang-Grafik, Wetter, Nachrichten und Infos zum Künstler · Rechts: ein Suchfeld für deine Alben und Titel</i></p>
 
 <p align="center">
   <img src="bilder/ClipGrabber-4-DJ-Pult.png" alt="DJ-Pult mit zwei Decks, Mischpult und Blenden" width="800">
 </p>
-<p align="center"><i>DJ-Pult: zwei Decks im Takt, Blenden zum Anklicken oder auf die Wellenform ziehen – oder der Auto-DJ mischt selbst, z. B. nur 80er.</i></p>
+<p align="center"><i>DJ-Pult: zwei Decks im Takt, Blenden zum Anklicken oder auf die Wellenform ziehen – oder der Auto-DJ mischt selbst.</i></p>
 
 ## Was ClipGrabber kann
 
@@ -45,9 +62,12 @@ Dazu gibt es einen Musik-Player, Internetradio und vieles mehr.
 - 🎧 **Musik-Player** mit Bibliothek, Suche, Warteschlange und passendem Musikvideo –
   mit Sterne-Bewertung, BPM, Lieblingsliedern und eigenen Wiedergabelisten
 - 🔊 **Alles gleich laut:** jeder Titel klingt gleich laut – auch beim Wechsel zwischen Radio und eigener Musik
-- 📻 **Internetradio** mit tausenden Sendern, Favoriten und Titelanzeige
+- 📻 **Internetradio** mit tausenden Sendern, Favoriten und Titelanzeige – bis zu 30 Minuten zurückspulen
+  und Lieder nachträglich sichern
 - 🎛️ **DJ-Pult** mit zwei Decks, Sync, Mischpult und Blenden (Echo, Filter, Aufbau …) – der Auto-DJ wählt
-  passende Titel und Übergänge selbst, auf Wunsch nur bestimmte Jahrzehnte, Genres oder Interpreten
+  passende Titel und Übergänge selbst, auf Wunsch nur bestimmte Jahrzehnte, Genres oder Interpreten;
+  „Überrasch mich“ stellt einen Mix zusammen
+- 🔈 **Mehrere Boxen gleichzeitig:** jede mit eigener Lautstärke, aufeinander abgestimmt, auch AirPlay
 - 🎤 **Karaoke und Transkription:** Liedtexte und Untertitel automatisch erzeugen (optional)
 - 🎞️ **Video-Studio** zum Ansehen und Ordnen deiner Videos
 - 📰 **Nachrichten** aus frei verfügbaren Quellen in Deutschland, Europa und den USA
@@ -129,6 +149,19 @@ video, music or images behind them. No ads, no subscription, no account. Plus a 
 internet radio and much more. **The app is available in English and German** – you choose the
 language on first launch and can change it anytime in Settings › General.
 
+### New in version 0.12.0
+
+- 📻 **Rewind the radio:** up to 30 minutes back – and save a song after the fact.
+  Title, cover and video change along with the song
+- 🤖 **DJ AI:** finds good spots for transitions and mixes differently every time.
+  “Surprise me” puts a mix together for you
+- 🎶 **Song in song:** a second track is blended into the one that's playing
+- ⚡ **Instant response:** play, pause and skip without delay, even with AirPlay speakers
+- 🔊 **Several speakers:** sync them using the music that's playing
+- 🧰 **New tools:** find duplicate tracks, show gaps in albums, put music on a USB stick
+
+Everything else is listed under [Releases](../../releases/latest).
+
 ### What ClipGrabber can do
 
 - 🎬 **Download videos** from YouTube, Vimeo, public broadcaster media libraries, social networks
@@ -139,9 +172,12 @@ language on first launch and can change it anytime in Settings › General.
 - 🎧 **Music player** with library, search, queue and matching music video – with star ratings,
   BPM, favorite songs and your own playlists
 - 🔊 **Even loudness:** every track plays at the same volume – also when switching between radio and your own music
-- 📻 **Internet radio** with thousands of stations, favorites and track display
+- 📻 **Internet radio** with thousands of stations, favorites and track display – rewind up to 30 minutes
+  and save songs after the fact
 - 🎛️ **DJ desk** with two decks, sync, mixer and transitions (echo, filter, riser …) – the Auto-DJ picks
-  matching songs and transitions by itself, optionally only certain decades, genres or artists
+  matching songs and transitions by itself, optionally only certain decades, genres or artists;
+  “Surprise me” puts a mix together
+- 🔈 **Several speakers at once:** each with its own volume, kept in sync, including AirPlay
 - 🎤 **Karaoke and transcription:** generate lyrics and subtitles automatically (optional)
 - 🎞️ **Video Studio** to watch and organize your videos
 - 📰 **News** from freely available sources in Germany, Europe and the US
